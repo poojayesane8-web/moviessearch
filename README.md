@@ -2,4 +2,4 @@
 
 ## For Developer Guild
 
-### `git clone https://github.com/username/moviessearch.git`
+### `git clone https://github.com/poojayesane8-web/moviessearch.git`
