@@ -1,0 +1,44 @@
+body{
+    background-color: rgba(0, 0, 255, 0.167);
+    width: 100%;
+    height: 100vh;
+
+}
+
+#title{
+    background-color: navy;
+    height: 10vh;
+    width: 100%;
+    color: white;
+    text-align: center;
+    padding-top: 2%;
+    padding-bottom: 2%;
+
+}
+
+#searcharea{
+    height: 10vh;
+    width: 100%;
+    padding-top: 2%;
+}
+
+
+#output{
+    background-color: rgba(245, 245, 245, 0.669);
+}
+
+#moviename{
+    background-color: cornsilk;
+    width: 35%;
+    height: 5vh;
+
+}
+
+#searchBtn{
+    background-color: rgb(60, 242, 60);
+    border-radius: 4px;
+    border-width: 3px;
+    border-style: solid;
+    height:4vh ;
+
+}
